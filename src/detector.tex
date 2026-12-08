@@ -1,0 +1,87 @@
+\chapter{The Experimental Apparatus}
+\label{chapter:lhc_cms}
+
+\begin{wbepi}{Marcel Proust}
+The real voyage of discovery consists not in seeking new landscapes but in having new eyes.
+\end{wbepi}
+
+The main objective of the LHC and CMS was to study the Higgs mechanism and EW SB?? Also make presecision measurements of SM.. The centre of mass energy of the beam and the luminosity are selected to explore physics BSM at the scale of 1TeV (or higher).. 
+
+\section{The Large Hadron Collider}
+The LHC is the largest particle accelerator. It's a 27km circular tunnel located at Swiss-French border. It was initially used as a  Large $e^+-e^-$ collider (LEP) but is currently used for collisions of proton-proton or lead ion beams. For this purpose, the underground tunnel has two pipes running parallely, such that one beam runs clockwise and the other runs counter-clockwise. The beams are fused at 4 collision points. These collision points are the locations of large particle detectors --- ATLAS, CMS, ALICE and LHCb. The CMS and ATLAS detectors are general purpose detectors, ALICE is a heavy ion detector and LHCb is focusses on physics involving the beauty quark.
+
+The proton- proton beam hydrogen source for proton beam production. multiple stages of acceleration.. Accelerator complex.. proton pronton and heavy ion data.. Multiple experiments, four major ones on ring: CMS, ATLAS, LHCb and ALICE.. delivered luminosity Run 2 from 2016 to 2018.
+
+Luminosity is the 
+\begin{figure}
+    \includegraphics[width=1.0\textwidth]{src/plots/detector/CCC-v2022.png}
+    \caption[The LHC accelerator complex with different experiments]{The LHC accelerator complex with different experiments}
+    \label{fig:LHC_CCC}
+\end{figure}
+
+\section{The CMS Detector}
+A cylindrical, nearly hermetic particle detector located at P5 on the LHC in Cessy, France. The detector has an outer radius of 15m and weights 17kilo tonnes.
+Covers $\eta$.. CMS coordinate system. MET. Why do we need to use eta..
+
+\begin{figure}
+    \includegraphics[width=1.0\textwidth]{src/plots/detector/cms_160312_02.pdf}
+    \caption[The CMS Detector]{CMS Detector}
+    \label{fig:CMS_detector}
+\end{figure}
+
+\begin{figure}
+    \includegraphics[page=2, width=1.0\textwidth]{src/plots/detector/axis3D_CMS.pdf}
+    \includegraphics[page=4, width=1.0\textwidth]{src/plots/detector/axis3D_CMS.pdf}
+    \caption[The CMS Detector Coordinate system]{CMS Detector coordinate system}
+    \label{fig:CMS_coordinate}
+\end{figure}
+
+\subsection{CMS Trigger}
+"The total proton-proton cross-section at √s = 14 TeV is expected to be roughly 100 mb. At design luminosity the general-purpose detectors will therefore observe an event rate of approximately billion inelastic events per second." Limited storage and bandwidth to transfer events at this rate, which implies a need to filter/ select interesting collision events only.. "The short time between bunch crossings, 25 ns, has major implications for the design of the read-out and trigger systems." Need to reduce from 100MHz to 1kHz. Computing resources and bandwidth constraints restrictions.Trigger tree:  L1 and HLT trigger. Events passing L1 trigger are passed on to HLT
+
+\subsection{CMS Solenoid Magnet}
+Large bending ability is required to measure the momentum of the charged particles. THe curvature of the trajectory of the particles is used to determine the momentum. Further momentum precision is important for MET reco (?).
+3.8 T magnetic field. Used to direct the charged particles in to the detector.. Solenoid.. Superconducting magnet.. Designed to ensure uniform magnetic field inside the detector. Iron yoke to concentrate field lines outside the detector. "because they have to transmit the large magnetic axial force corresponding to 14 700 t, without allowing local displacements due to possible gaps" .. ". The CMS solenoid provides a homogeneous magnetic field of 4 T over the full volume of the tracker."
+
+\subsection{Silicon Tracker}
+Innermost detector. "The inner tracking system of CMS is designed to provide a precise and efficient measurement of the trajectories of charged particles emerging from the LHC collisions, as well as a precise reconstruction of secondary vertices. It surrounds the interaction point and has a length of 5.8m and a diameter of 2.5m " Effective measurement of momentum, implies the tracker must interact as little as possible with the particle. Reconstructing trajectory of charged particle. Silicon tracker: high precession and efficiency. Pixel + strips.. Require pixel detectors close to beam for efficient reco of $\tau$ s and b- jets. b-jets in particular have a displaced secondary vertesx. Tracker is used to reco primary vertices. (Also helps to identify pile-up events?) 
+Why imp?
+Precise tracking helps 
+
+\subsection{Electronic Calorimeter}
+"a homogeneous scintillating-crystals-based electromagnetic calorimeter." Contains PS in region in front of ECAl for $\pi^0$ rejection. (pion separation from electrons, $\mu$ are imp for isolation.. $\pi^0\rightarrow\gamma\gamma$ important for $\tau$ reco). 
+
+\subsection{Hadron Calorimeter}
+"Good missing-transverse-energy and dijet-mass resolution, requiring hadron calorimeters with a large hermetic geometric coverage and with fine lateral segmentation." For charges hadrons.. What are hadrons? What are jets.. Collimated cones of particles since QCD prohibits individual quarks from existing in nature. HCal needs to be more bulky "stoping energy of charged hadrons". Important for anaylsis object reconstructions: jets, b jets, taus,,
+The Hadronic Calorimeter is located outside the ECAL, ranging from R= 1.77m to the inner extent of the magnet, i.e., R=2.95. The CMS HCAL consists of 4 sections depending on their location in the detector--- hadron barrel(HB), endcap (HE), outer (HO) and forward (HF) calorimeters. For searches, it is important to be able to reconstruct jets from hadronic activity, and determine the apparent missing transverse energy in an event. Quarks (except for the top quark) hadronize before they can decay (QCD). Hence, they can't exist individual quarks, and are instead reconstucted as "jets" which are collimated cones of energy deposits in the calorimeters. These hadrons are heavier and require larger stopping energy. For this reason, the HCAL is made of brass plates. The hadron calorimeter consists of a stopping material and a scintillator. The stopping material, ie, the brass and steel absorber plates, slows down the hadron as its name suggests and the plastic scintillator acts as light spectrometer of sorts to determine the energy of the particle. 
+
+
+\subsection{Muon Systems}
+"The muon system has 3 functions: muon identification, momentum measurement, and triggering. Good muon momentum resolution and trigger capability are enabled by the high-field solenoidal magnet and its flux-return yoke. The latter also serves as a hadron absorber for the identification of muons."
+The CMS detector was primarily designed with the Higgs detection in mind. The 4 lepton channel was one such searched signature. Other than the Higgs, leptonic final states are useful in searches due to their clean signatures. While electrons have radiative losses in the tracker and taus decay in the calorimeters, it is muons are depended upon for new physics searches and precision measurements. Muons are uniquely placed to be both heavy enough to travel through the detector 
+The CMS detector can "is capable of" detecting muons over the entire kinematic \pT spectrum of the LHC. coming from the collisions in 
+outermost and barrel. Barrel: DT and RPCs. Endcaps: CSC
+% % \providecommand{\PGgst}{\HepParticle{\PGg}{}{\ast}\xspace}
+% \newcommand{\ee}{{\ensuremath{ee}}\xspace}
+% \newcommand{\mumu}{{\ensuremath{\mu\mu}}\xspace}
+% \newcommand{\emu}{{\ensuremath{e\mu}}\xspace}
+% \newcommand{\etau}{{\ensuremath{e\tau_{h}}\xspace}}
+% \newcommand{\mutau}{{\ensuremath{\mu\tau_{h}}\xspace}
+% \newcommand{\wjets}{\ensuremath{W+\text{jets}}\xspace}
+% \newcommand{\il}{138\{fb}^{-1}]}
+% \newcommand{\Paa}{\ensuremath{f_{1}}\xspace}
+% \newcommand{\Pab}{\ensuremath{f_{2}}\xspace}
+% \newcommand{\maa}{\ensuremath{m_{\Paa}}\xspace}
+% \newcommand{\mab}{\ensuremath{m_{\Pab}}\xspace}
+% \newcommand{\mtt}{\ensuremath{m_{\tau\tau}}\xspace}
+% \newcommand{\mbb}{\ensuremath{m_{bb}}\xspace}
+% \newcommand{\mellell}{\ensuremath{m_{\ell\ell}}\xspace}
+% \newcommand{\dzeta}{\ensuremath{D_{\zeta}}\xspace}
+% \newcommand{\ttjets}{\ensuremath{\tt+\text{jets}}\xspace}
+% \newcommand{\GeV}{\ensuremath{\text{GeV}}}
+% \newcommand{\CL}{CL}
+% % \newlength\cmsTabSkip\setlength{\cmsTabSkip}{1ex}
+
+% \maketitle 
+% \section{Introduction}
+% In the standard model (SM), the Brout--Englert--Higgs mechanism
